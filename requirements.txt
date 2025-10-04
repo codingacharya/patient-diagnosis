@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+plotly
+torch
+seaborn
+monai
+pydicom
+streamlit
+pillow
+torchvision

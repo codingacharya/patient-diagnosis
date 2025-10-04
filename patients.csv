@@ -1,0 +1,4 @@
+patient_id,age,sex,history,WBC,Troponin
+P001,56,Male,"Persistent cough and shortness of breath",14000,0.01
+P002,63,Female,"Chest pain radiating to left arm with sweating",8000,0.9
+P003,45,Male,"Severe headache, nausea, vomiting",8500,0.02

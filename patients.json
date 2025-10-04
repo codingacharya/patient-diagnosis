@@ -1,0 +1,62 @@
+[
+  {
+    "patient_id": "P001",
+    "demographics": {
+      "age": 56,
+      "sex": "Male"
+    },
+    "history": "Patient complains of persistent cough and shortness of breath for 2 weeks.",
+    "labs": {
+      "WBC": 14000,
+      "Hemoglobin": 12.5,
+      "CRP": 45.2,
+      "Blood_Glucose": 110
+    },
+    "imaging": {
+      "modality": "Chest X-ray",
+      "file_path": "data/images/P001_chestxray.png",
+      "findings": "Right lower lobe consolidation"
+    },
+    "ground_truth_diagnosis": "Community-acquired pneumonia"
+  },
+  {
+    "patient_id": "P002",
+    "demographics": {
+      "age": 63,
+      "sex": "Female"
+    },
+    "history": "Patient reports chest pain radiating to the left arm with sweating.",
+    "labs": {
+      "Troponin": 0.8,
+      "CK_MB": 40,
+      "LDL": 160,
+      "Blood_Pressure": "160/100"
+    },
+    "imaging": {
+      "modality": "ECG + Echocardiogram",
+      "file_path": "data/images/P002_ecg.png",
+      "findings": "ST-segment elevation in leads II, III, aVF"
+    },
+    "ground_truth_diagnosis": "Acute Myocardial Infarction"
+  },
+  {
+    "patient_id": "P003",
+    "demographics": {
+      "age": 45,
+      "sex": "Male"
+    },
+    "history": "Patient has severe headache, nausea, and vomiting for 12 hours.",
+    "labs": {
+      "Platelets": 180000,
+      "INR": 1.0,
+      "Sodium": 138,
+      "Potassium": 4.2
+    },
+    "imaging": {
+      "modality": "CT Head",
+      "file_path": "data/images/P003_ct.png",
+      "findings": "Hyperdense area in left temporal lobe"
+    },
+    "ground_truth_diagnosis": "Intracranial Hemorrhage"
+  }
+]
